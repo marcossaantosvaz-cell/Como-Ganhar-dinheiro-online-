@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Como Ganhar Dinheiro Online - eBook</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; color: #333; }
+    header { background: #4CAF50; color: white; padding: 20px; text-align: center; }
+    section { max-width: 800px; margin: auto; padding: 20px; }
+    h1, h2 { color: #222; }
+    ul { list-style: none; padding: 0; }
+    li { margin: 10px 0; }
+    a.botao { display: inline-block; padding: 12px 20px; background: #4CAF50; color: white; text-decoration: none; border-radius: 5px; }
+    a.botao:hover { background: #45a049; }
+    footer { background: #222; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Como Ganhar Dinheiro Online</h1>
+    <p>Guia Prático para Iniciantes – por Marcos</p>
+  </header>
+
+  <section>
+    <h2>📖 O que você vai aprender</h2>
+    <ul>
+      <li>✔️ Estratégias simples para começar do zero</li>
+      <li>✔️ As melhores formas de ganhar dinheiro na internet</li>
+      <li>✔️ Dicas de marketing digital para vender todos os dias</li>
+      <li>✔️ Como evitar os erros que fazem muitos desistirem</li>
+      <li>✔️ Checklist prático para colocar em ação imediatamente</li>
+    </ul>
+
+    <h2>🚀 Por que este eBook é para você?</h2>
+    <p>Se você deseja conquistar liberdade financeira e trabalhar de onde quiser, este guia é o seu primeiro passo.</p>
+
+    <p><a href="https://kiwify.com/comprar" class="botao">👉 Quero começar agora!</a></p>
+
+    <h2>🔒 Garantia</h2>
+    <p>Você tem 7 dias de garantia! Se não gostar do conteúdo, pode solicitar reembolso total.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Marcos – Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
